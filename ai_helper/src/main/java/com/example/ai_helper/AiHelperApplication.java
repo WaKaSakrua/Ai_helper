@@ -8,5 +8,5 @@ public class AiHelperApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(AiHelperApplication.class, args);
 	}
-
+	
 }

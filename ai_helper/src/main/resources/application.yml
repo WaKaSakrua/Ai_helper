@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://115.191.27.177:3306/
+    username: root_remote
+    password: hjkl7pM
+  application:
+    name: ai_helper # 项目名称
+  ai:
+    openai:  # 兼容OpenAI协议的模型（如DeepSeek、通义千问）
+      api-key: sk-28eed4e51af6493eb2420629bf3c40c3  # 替换为你的API密钥（从DeepSeek/OpenAI官网获取）
+      base-url: https://api.deepseek.com  # DeepSeek的API基础地址（OpenAI为https://api.openai.com/v1）
+      chat:
+        options:
+          model: deepseek-chat  # 模型名称（DeepSeek的对话模型）
+          temperature: 0.8  # 输出随机性（0~1，0为确定性输出，1为最大随机性）
+          max-tokens: 1024  # 最大输出 tokens（避免生成过长内容）
